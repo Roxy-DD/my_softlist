@@ -428,6 +428,11 @@ software:
     name: Navicat Premium
     note: 商业化跨平台数据库管理工具，统一连接和管理多种关系型及部分 NoSQL 数据库，支持数据传输与同步
 
+  # --- 文献管理与学术研究 ---
+  - id: zotero
+    name: Zotero
+    note: 开源文献管理软件，用于收集、整理、标注学术文献与 PDF，管理引文并生成参考文献
+
   # --- 思维与知识组织 ---
   - id: xmind
     name: XMind
