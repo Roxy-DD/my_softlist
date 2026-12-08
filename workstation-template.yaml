@@ -428,6 +428,11 @@ software:
     name: Navicat Premium
     note: 商业化跨平台数据库管理工具，统一连接和管理多种关系型及部分 NoSQL 数据库，支持数据传输与同步
 
+  # --- 图书阅读 ---
+  - id: readest
+    name: Readest
+    note: 开源跨平台电子书阅读器，支持 iOS/iPadOS 与 Windows；支持电子书阅读、书签、高亮和笔记，并提供跨设备同步与局域网传书功能
+
   # --- 文献管理与学术研究 ---
   - id: zotero
     name: Zotero
