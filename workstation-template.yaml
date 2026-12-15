@@ -434,6 +434,10 @@ software:
     name: PureRef
     note: 参考图像整理与展示工具，可将图片集中到自由排布的参考画布中
 
+  - id: curio
+    name: Curio
+    note: 免费开源（GPL-3.0）的本地优先数字资产管理器，支持图片、视频、音频、文档、字体及 3D 模型等素材管理、标签检索、重复检测和 Eagle 素材库导入；项目处于早期开发阶段，简体中文界面支持尚未确认
+
   - id: navicat-premium
     name: Navicat Premium
     note: 商业化跨平台数据库管理工具，统一连接和管理多种关系型及部分 NoSQL 数据库，支持数据传输与同步
