@@ -419,6 +419,16 @@ software:
     name: KiCad
     note: 开源电子设计自动化（EDA）软件，支持原理图设计与 PCB 布局
 
+  # --- 数字绘画与插画 ---
+  - id: krita
+    name: Krita
+    note: 免费开源的专业数字绘画软件，支持图层、笔刷、蒙版、色彩管理及逐帧动画，适用于二次元插画、角色立绘与游戏原画
+
+  # --- 像素画与精灵动画 ---
+  - id: pixelorama
+    name: Pixelorama
+    note: 免费开源的像素画与动画编辑器，支持图层、调色板、逐帧动画、洋葱皮及 Tilemap，适用于游戏 Sprite、Tileset 与像素动画
+
   # --- 设计与素材管理 ---
   - id: pureref
     name: PureRef
