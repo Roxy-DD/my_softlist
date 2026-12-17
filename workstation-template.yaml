@@ -367,6 +367,11 @@ software:
     path_policy: custom
     data_paths: ["浏览器本地存储的图表与文档", ".ofk 架构图文件", ".openflow.json 文档"]
   
+  # --- 项目与任务管理 ---
+  - id: super-productivity
+    name: Super Productivity
+    note: 免费开源（MIT）的本地优先个人任务管理与日程规划应用，支持项目、任务与子任务、看板（Kanban）、艾森豪威尔矩阵、日程时间线、时间追踪及番茄钟；Windows 桌面版默认本地存储并支持离线使用，可选 WebDAV、Dropbox 或 Super Sync 同步
+
   # --- 效率与笔记 ---
   - id: mdm
     name: Mister Download Manager (MDM)
